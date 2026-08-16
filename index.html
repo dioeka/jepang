@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nihongo — Belajar Bahasa Jepang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-jp">日本語</span>
+      <span class="brand-text">Nihongo</span>
+    </div>
+    <button class="nav-toggle" aria-label="Menu" id="navToggle">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#hiragana">Hiragana</a></li>
+      <li><a href="#katakana">Katakana</a></li>
+      <li><a href="#kosakata">Kosakata</a></li>
+      <li><a href="#latihan">Latihan</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="beranda">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">無料で学ぶ</p>
+      <h1>Belajar Bahasa Jepang<br><span class="gradient-text">Gratis &amp; Interaktif</span></h1>
+      <p class="hero-desc">Kuasai Hiragana, Katakana, dan kosakata JLPT N5–N4 dengan panduan lengkap dan latihan interaktif.</p>
+      <div class="hero-actions">
+        <a href="#hiragana" class="btn btn-primary">Mulai Belajar</a>
+        <a href="#latihan" class="btn btn-outline">Coba Latihan</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">46</span>
+          <span class="stat-label">Hiragana</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">46</span>
+          <span class="stat-label">Katakana</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">564</span>
+          <span class="stat-label">Kosakata</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">N5–N4</span>
+          <span class="stat-label">JLPT Level</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section class="section" id="hiragana">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">あ</span>
+        <h2>Hiragana</h2>
+        <p>Huruf fonetik Jepang untuk kata asli, partikel, dan tata bahasa.</p>
+      </div>
+      <div class="kana-grid" id="hiraganaGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="katakana">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">ア</span>
+        <h2>Katakana</h2>
+        <p>Digunakan untuk kata serapan asing, nama asing, dan penekanan.</p>
+      </div>
+      <div class="kana-grid" id="katakanaGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="kosakata">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">語</span>
+        <h2>Kosakata JLPT N5 &amp; N4</h2>
+        <p>564 kata penting untuk persiapan ujian JLPT level N5 dan N4.</p>
+      </div>
+      <div class="level-filters" id="levelFilters">
+        <button class="level-btn active" data-level="all">Semua Level</button>
+        <button class="level-btn" data-level="n5">N5 <span class="level-count">292</span></button>
+        <button class="level-btn" data-level="n4">N4 <span class="level-count">272</span></button>
+      </div>
+      <div class="vocab-toolbar">
+        <input type="search" class="vocab-search" id="vocabSearch" placeholder="Cari kata (Jepang, romaji, atau arti)...">
+        <span class="vocab-count" id="vocabCount"></span>
+      </div>
+      <div class="vocab-filters" id="vocabFilters">
+        <button class="filter-btn active" data-category="all">Semua</button>
+        <button class="filter-btn" data-category="sapaan">Sapaan</button>
+        <button class="filter-btn" data-category="angka">Angka</button>
+        <button class="filter-btn" data-category="waktu">Waktu</button>
+        <button class="filter-btn" data-category="keluarga">Keluarga</button>
+        <button class="filter-btn" data-category="makanan">Makanan</button>
+        <button class="filter-btn" data-category="tempat">Tempat</button>
+        <button class="filter-btn" data-category="kata_kerja">Kata Kerja</button>
+        <button class="filter-btn" data-category="kata_sifat">Kata Sifat</button>
+        <button class="filter-btn" data-category="benda">Benda</button>
+        <button class="filter-btn" data-category="transportasi">Transportasi</button>
+        <button class="filter-btn" data-category="tubuh">Tubuh</button>
+        <button class="filter-btn" data-category="warna">Warna</button>
+        <button class="filter-btn" data-category="cuaca">Cuaca</button>
+        <button class="filter-btn" data-category="pekerjaan">Pekerjaan <span class="cat-badge">N4+</span></button>
+        <button class="filter-btn" data-category="perasaan">Perasaan <span class="cat-badge">N4+</span></button>
+        <button class="filter-btn" data-category="masyarakat">Masyarakat <span class="cat-badge">N4+</span></button>
+        <button class="filter-btn" data-category="kesehatan">Kesehatan <span class="cat-badge">N4+</span></button>
+        <button class="filter-btn" data-category="alam">Alam <span class="cat-badge">N4+</span></button>
+      </div>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="latihan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">練</span>
+        <h2>Latihan Interaktif</h2>
+        <p>Uji pemahamanmu dengan kuis cepat.</p>
+      </div>
+
+      <div class="quiz-panel">
+        <div class="quiz-settings">
+          <label>
+            Mode
+            <select id="quizMode">
+              <option value="hiragana">Hiragana → Romaji</option>
+              <option value="katakana">Katakana → Romaji</option>
+              <option value="vocab">Kosakata Semua → Arti</option>
+              <option value="vocab-n5">Kosakata N5 → Arti</option>
+              <option value="vocab-n4">Kosakata N4 → Arti</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" id="startQuiz">Mulai Kuis</button>
+        </div>
+
+        <div class="quiz-area hidden" id="quizArea">
+          <div class="quiz-progress">
+            <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+            <span id="quizCounter">1 / 10</span>
+          </div>
+          <div class="quiz-card" id="quizCard">
+            <p class="quiz-question" id="quizQuestion">あ</p>
+            <p class="quiz-hint" id="quizHint">Ketik romaji-nya</p>
+            <input type="text" class="quiz-input" id="quizInput" placeholder="Contoh: a" autocomplete="off">
+            <button class="btn btn-primary" id="submitAnswer">Jawab</button>
+          </div>
+          <div class="quiz-feedback hidden" id="quizFeedback">
+            <p class="feedback-text" id="feedbackText"></p>
+            <button class="btn btn-outline" id="nextQuestion">Lanjut</button>
+          </div>
+        </div>
+
+        <div class="quiz-result hidden" id="quizResult">
+          <h3>Hasil Latihan</h3>
+          <p class="result-score" id="resultScore">8 / 10</p>
+          <p class="result-message" id="resultMessage">Bagus sekali!</p>
+          <button class="btn btn-primary" id="retryQuiz">Ulangi</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>日本語を勉強しましょう — Mari belajar bahasa Jepang bersama.</p>
+    <p class="footer-copy">&copy; 2026 Nihongo</p>
+  </footer>
+
+  <div class="kana-tooltip hidden" id="kanaTooltip">
+    <span class="tooltip-char"></span>
+    <span class="tooltip-romaji"></span>
+  </div>
+
+  <script src="js/vocab-n5.js"></script>
+  <script src="js/vocab-n4.js"></script>
+  <script src="js/vocab.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
